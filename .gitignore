@@ -1,0 +1,9 @@
+# versões antigas e arquivos que o site não usa
+index.v*.html
+styles.v*.css
+assets/arrow-yellow.png
+assets/coin.png
+assets/instagram.png
+assets/rocket.png
+assets/users.png
+assets/whatsapp-yellow.png
